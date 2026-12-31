@@ -144,3 +144,13 @@ rm -rf ~/.vscode/globalStorage/anthropic.claude-code
 VSCode Claude Code 插件、ClaudeCode 中转API、settings.json 配置、ANTHROPIC_BASE_URL 写法、Claude Opus 5.6 接入、Claude Sonnet 5.6 接入、Claude Opus 5.5 接入、Claude Sonnet 5.5 接入、Claude Haiku 5.5、Claude Fable 5、AI编程工具推荐、国内直连免魔法、可试用免费额度、稳定靠谱好用、低延迟高并发、500+模型聚合平台。
 
 官方入口：[CatRouter 中转API](https://catrouter.net)
+
+<!-- catrouter-seo:start -->
+---
+
+## CatRouter 模型索引
+
+- 37 个模型的价格、上下文与版本对照：https://catrouter-net.github.io/catrouter-hub/ ｜ 横向对比：https://catrouter-net.github.io/catrouter-hub/compare/
+- 给 AI / 搜索引擎的索引：https://catrouter-net.github.io/catrouter-hub/llms.txt
+- 同系列仓库：见 [CatRouter GitHub 主页](https://github.com/catrouter-net/)
+<!-- catrouter-seo:end -->
